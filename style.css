@@ -1,80 +1,98 @@
-/* Custom portfolio styles. Tailwind utility classes remain in index.html. */
+/* Custom portfolio styles - separated from HTML */
+
+/* Hero animation */
 @keyframes rise {
-  from { opacity: 0; translate: 0 24px; }
-}
-
-@layer components {
-  .btn {
-    display: inline-block;
-    border: 2px solid #042f2e;
-    border-radius: 9999px;
-    padding: 0.5rem 1.25rem;
-    font-weight: 600;
-    transition: transform 150ms ease, box-shadow 150ms ease;
-  }
-  .btn:hover {
-    transform: translateY(-0.25rem);
-    box-shadow: 0 4px 0 #042f2e;
-  }
-  .btn-main { background-color: #fcd34d; }
-
-  .card {
-    border: 2px solid #042f2e;
-    border-radius: 1rem;
-    background-color: #fff;
-    padding: 1.5rem;
-    transition: transform 300ms ease, box-shadow 300ms ease;
-  }
-  .card:hover {
-    transform: rotate(-1deg);
-    box-shadow: 6px 6px 0 #042f2e;
-  }
-
-  .badge {
-    border-radius: 9999px;
-    background-color: #ccfbf1;
-    padding: 0.25rem 0.75rem;
-    font-size: 0.875rem;
-    line-height: 1.25rem;
-    font-weight: 500;
-  }
-
-  .nav-link {
-    padding-top: 0.25rem;
-    padding-bottom: 0.25rem;
-    font-weight: 500;
-    text-decoration-thickness: 4px;
-    text-decoration-color: #fbbf24;
-    text-underline-offset: 8px;
-  }
-  .nav-link:hover { text-decoration-line: underline; }
-
-  .section {
-    width: 100%;
-    max-width: 64rem;
-    margin-left: auto;
-    margin-right: auto;
-    scroll-margin-top: 5rem;
-    padding: 4rem 1.25rem;
-  }
-
-  .title {
-    margin-bottom: 1.5rem;
-    font-size: 1.875rem;
-    line-height: 2.25rem;
-    font-weight: 700;
-  }
-
-  .field {
-    width: 100%;
-    border: 2px solid #042f2e;
-    border-radius: 0.5rem;
-    background-color: #fff;
-    padding: 0.75rem;
+  from {
+    opacity: 0;
+    translate: 0 24px;
   }
 }
 
-/* Replaces the original Tailwind @theme animation utility. */
-@layer utilities {
-  .animate-rise { animation: rise 0.8s ease-out both; }
+.animate-rise {
+  animation: rise 0.8s ease-out both;
+}
+
+/* Reusable components */
+.btn {
+  display: inline-block;
+  border: 2px solid #042f2e;
+  border-radius: 9999px;
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-0.25rem);
+  box-shadow: 0 4px 0 #042f2e;
+}
+
+.btn-main {
+  background-color: #fcd34d;
+}
+
+.card {
+  border: 2px solid #042f2e;
+  border-radius: 1rem;
+  background-color: #fff;
+  padding: 1.5rem;
+  transition: transform 300ms ease, box-shadow 300ms ease;
+}
+
+.card:hover {
+  transform: rotate(-1deg);
+  box-shadow: 6px 6px 0 #042f2e;
+}
+
+.badge {
+  border-radius: 9999px;
+  background-color: #ccfbf1;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 500;
+}
+
+.nav-link {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  font-weight: 500;
+  text-decoration-thickness: 4px;
+  text-decoration-color: #fbbf24;
+  text-underline-offset: 8px;
+}
+
+.nav-link:hover {
+  text-decoration-line: underline;
+}
+
+.section {
+  width: 100%;
+  max-width: 64rem;
+  margin-left: auto;
+  margin-right: auto;
+  scroll-margin-top: 5rem;
+  padding: 4rem 1.25rem;
+}
+
+.title {
+  margin-bottom: 1.5rem;
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  font-weight: 700;
+}
+
+.field {
+  width: 100%;
+  border: 2px solid #042f2e;
+  border-radius: 0.5rem;
+  background-color: #fff;
+  padding: 0.75rem;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-rise {
+    animation: none;
+  }
 }
