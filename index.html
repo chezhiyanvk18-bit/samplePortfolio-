@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chezhiyan V K | Portfolio</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13"></script>
+</head>
+<body class="bg-teal-50 text-teal-950">
+
+  <header class="sticky top-0 z-10 border-b-2 border-teal-950 bg-teal-50">
+    <nav class="mx-auto flex max-w-5xl flex-wrap items-center justify-between px-5 py-4">
+      <a href="#home" class="text-xl font-bold">Chezhiyan V K</a>
+      <button id="menuBtn" class="btn md:hidden" aria-expanded="false">Menu</button>
+      <div id="menu" class="hidden w-full flex-col gap-3 pt-4 md:flex md:w-auto md:flex-row md:gap-8 md:pt-0">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="section grid items-center gap-10 md:grid-cols-2">
+      <div class="motion-safe:animate-rise">
+        <h1 class="text-4xl font-extrabold sm:text-5xl lg:text-6xl">Hi, I'm Chezhiyan V K</h1>
+        <p class="mt-3 text-xl font-semibold text-teal-700">Computer Science (AI &amp; ML) Student</p>
+        <p class="mt-4 max-w-md">I build responsive websites and I am exploring computer vision and generative AI.</p>
+        <div class="mt-6 flex flex-wrap gap-4">
+          <a href="#projects" class="btn btn-main">See my projects</a>
+          <a href="#contact" class="btn">Contact me</a>
+        </div>
+      </div>
+
+      <!-- My idea: a live Tailwind playground -->
+      <div class="rounded-2xl bg-teal-950 p-6 text-center text-white motion-safe:animate-rise [animation-delay:200ms]">
+        <p class="mb-6">Tap a class and watch the box change</p>
+        <div class="grid h-40 place-items-center">
+          <div id="box" class="grid size-24 place-items-center bg-amber-300 text-3xl font-bold text-teal-950 transition-all duration-500">&lt;/&gt;</div>
+        </div>
+        <div class="mt-6 flex flex-wrap justify-center gap-2">
+          <button class="toggle badge text-teal-950" aria-pressed="false">rotate-45</button>
+          <button class="toggle badge text-teal-950" aria-pressed="false">rounded-full</button>
+          <button class="toggle badge text-teal-950" aria-pressed="false">scale-125</button>
+          <button class="toggle badge text-teal-950" aria-pressed="false">bg-pink-300</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="title">About me</h2>
+      <p class="max-w-2xl text-lg">I'm a second-year B.E. Computer Science student specialising in AI and Machine Learning. I'm interested in computer vision, generative AI and building for the web.</p>
+      <div class="mt-8 grid gap-5 md:grid-cols-2">
+        <div class="card">
+          <h3 class="mb-2 font-bold">Education</h3>
+          <p>Sri Krishna College of Engineering and Technology, Coimbatore (2025–2029)</p>
+          <p class="mt-2">CGPA 9.07 / 10</p>
+        </div>
+        <div class="card">
+          <h3 class="mb-2 font-bold">Certifications (2025)</h3>
+          <ul class="list-disc pl-5">
+            <li>Google AI Essentials</li>
+            <li>Python for Data Science, AI &amp; Development (IBM)</li>
+            <li>UI/UX Design Specialisation (Google)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="title">Skills and technologies</h2>
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="card"><h3 class="mb-3 font-bold">Languages</h3><div class="flex flex-wrap gap-2"><span class="badge">Python</span><span class="badge">C++</span><span class="badge">JavaScript</span><span class="badge">TypeScript</span></div></div>
+        <div class="card"><h3 class="mb-3 font-bold">Web</h3><div class="flex flex-wrap gap-2"><span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">Tailwind</span><span class="badge">REST APIs</span></div></div>
+        <div class="card"><h3 class="mb-3 font-bold">AI and ML</h3><div class="flex flex-wrap gap-2"><span class="badge">OpenCV</span><span class="badge">Scikit-learn</span><span class="badge">NumPy</span><span class="badge">Pandas</span><span class="badge">Matplotlib</span></div></div>
+        <div class="card"><h3 class="mb-3 font-bold">Generative AI</h3><div class="flex flex-wrap gap-2"><span class="badge">RAG</span><span class="badge">Prompt Engineering</span><span class="badge">LLM Integration</span></div></div>
+        <div class="card"><h3 class="mb-3 font-bold">Tools</h3><div class="flex flex-wrap gap-2"><span class="badge">Git</span><span class="badge">GitHub</span><span class="badge">VS Code</span><span class="badge">Postman</span><span class="badge">Colab</span></div></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="title">Projects</h2>
+      <div class="grid gap-5 md:grid-cols-3">
+        <article class="card">
+          <h3 class="text-xl font-bold">AI Helmet Detection</h3>
+          <p class="my-3">Real-time detection of people not wearing helmets, using Python and OpenCV.</p>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">Telecom RAG Q&amp;A</h3>
+          <p class="my-3">Hackathon project: a retrieval-augmented question answering pipeline, evaluated with RAGAS.</p>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">ML Model Studies</h3>
+          <p class="my-3">Compared Logistic Regression, Decision Trees, k-NN and SVM with Scikit-learn.</p>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">TaskFlow</h3>
+          <p class="my-3">A task manager with full CRUD and saved data, in plain JavaScript.</p>
+          <a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Capstone-Project">View code</a>
+          <a class="nav-link ml-4" href="https://capstoneproject-psi-lilac.vercel.app">Live demo</a>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">Product Browser</h3>
+          <p class="my-3">Live API data with search, sorting, categories and a saved cart.</p>
+          <a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Dynamic-JavaScript-DOM">View code</a>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">AYASK (team project)</h3>
+          <p class="my-3">Conveyor belt health monitoring system for Smart India Hackathon.</p>
+          <a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Ayask">View code</a>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">Orbit Admin</h3>
+          <p class="my-3">A responsive dashboard made with Grid, Flexbox and CSS animations.</p>
+          <a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Admin">View code</a>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">ShipIt Chennai 2027</h3>
+          <p class="my-3">A landing page for a fictional developer conference, in HTML and CSS.</p>
+          <a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Responsive-Event-Landing-Page">View code</a>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">Design Tokens Dashboard</h3>
+          <p class="my-3">Mobile-first layout with CSS variables and light and dark themes.</p>
+          <a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Responsive-Design-Tokens-Mobile-First-CSS-Architecture">View code</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="title">Contact</h2>
+      <!-- FormSubmit emails each message to me -->
+      <form action="https://formsubmit.co/chezhiyanvk18@gmail.com" method="POST" class="grid max-w-xl gap-4">
+        <input class="field" type="text" name="name" placeholder="Your name" aria-label="Your name" required>
+        <input class="field" type="email" name="email" placeholder="Your email" aria-label="Your email" required>
+        <textarea class="field" name="message" rows="4" placeholder="Your message" aria-label="Your message" required></textarea>
+        <button class="btn btn-main justify-self-start">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="flex flex-col items-center gap-4 bg-teal-950 p-8 text-white sm:flex-row sm:justify-between">
+    <p>© 2026 Chezhiyan V K</p>
+    <div class="flex gap-6">
+      <a class="nav-link" href="https://github.com/chezhiyanvk18-bit">GitHub</a>
+      <a class="nav-link" href="https://www.linkedin.com/in/chezhiyan-v-k">LinkedIn</a>
+      <a class="nav-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=chezhiyanvk18@gmail.com" target="_blank" rel="noopener">✉ chezhiyanvk18@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

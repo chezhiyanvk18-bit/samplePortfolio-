@@ -1,0 +1,16 @@
+/* My theme: one new animation */
+@theme {
+  --animate-rise: rise 0.8s ease-out both;
+  @keyframes rise { from { opacity: 0; translate: 0 24px; } }
+}
+/* Reusable components */
+@layer components {
+  .btn { @apply inline-block rounded-full border-2 border-teal-950 px-5 py-2 font-semibold transition hover:-translate-y-1 hover:shadow-[0_4px_0_#042f2e]; }
+  .btn-main { @apply bg-amber-300; }
+  .card { @apply rounded-2xl border-2 border-teal-950 bg-white p-6 transition duration-300 hover:-rotate-1 hover:shadow-[6px_6px_0_#042f2e]; }
+  .badge { @apply rounded-full bg-teal-100 px-3 py-1 text-sm font-medium; }
+  .nav-link { @apply py-1 font-medium underline-offset-8 decoration-amber-400 decoration-4 hover:underline; }
+  .section { @apply mx-auto max-w-5xl scroll-mt-20 px-5 py-16; }
+  .title { @apply mb-6 text-3xl font-bold; }
+  .field { @apply w-full rounded-lg border-2 border-teal-950 bg-white p-3; }
+}
