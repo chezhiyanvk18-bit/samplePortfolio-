@@ -5,8 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chezhiyan V K | Portfolio</title>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.13"></script>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+  <style type="text/tailwindcss">
+    /* My theme: one new animation */
+    @theme {
+      --animate-rise: rise 0.8s ease-out both;
+      @keyframes rise { from { opacity: 0; translate: 0 24px; } }
+    }
+    /* Reusable components */
+    @layer components {
+      .btn { @apply inline-block rounded-full border-2 border-teal-950 px-5 py-2 font-semibold transition hover:-translate-y-1 hover:shadow-[0_4px_0_#042f2e]; }
+      .btn-main { @apply bg-amber-300; }
+      .card { @apply rounded-2xl border-2 border-teal-950 bg-white p-6 transition duration-300 hover:-rotate-1 hover:shadow-[6px_6px_0_#042f2e]; }
+      .badge { @apply rounded-full bg-teal-100 px-3 py-1 text-sm font-medium; }
+      .nav-link { @apply py-1 font-medium underline-offset-8 decoration-amber-400 decoration-4 hover:underline; }
+      .section { @apply mx-auto max-w-5xl scroll-mt-20 px-5 py-16; }
+      .title { @apply mb-6 text-3xl font-bold; }
+      .field { @apply w-full rounded-lg border-2 border-teal-950 bg-white p-3; }
+    }
+  </style>
 </head>
 <body class="bg-teal-50 text-teal-950">
 
@@ -24,6 +40,7 @@
   </header>
 
   <main>
+    <!-- Hero -->
     <section id="home" class="section grid items-center gap-10 md:grid-cols-2">
       <div class="motion-safe:animate-rise">
         <h1 class="text-4xl font-extrabold sm:text-5xl lg:text-6xl">Hi, I'm Chezhiyan V K</h1>
@@ -35,6 +52,7 @@
         </div>
       </div>
 
+      <!-- My idea: a live Tailwind playground -->
       <div class="rounded-2xl bg-teal-950 p-6 text-center text-white motion-safe:animate-rise [animation-delay:200ms]">
         <p class="mb-6">Tap a class and watch the box change</p>
         <div class="grid h-40 place-items-center">
@@ -83,20 +101,55 @@
     <section id="projects" class="section">
       <h2 class="title">Projects</h2>
       <div class="grid gap-5 md:grid-cols-3">
-        <article class="card"><h3 class="text-xl font-bold">AI Helmet Detection</h3><p class="my-3">Real-time detection of people not wearing helmets, using Python and OpenCV.</p></article>
-        <article class="card"><h3 class="text-xl font-bold">Telecom RAG Q&amp;A</h3><p class="my-3">Hackathon project: a retrieval-augmented question answering pipeline, evaluated with RAGAS.</p></article>
-        <article class="card"><h3 class="text-xl font-bold">ML Model Studies</h3><p class="my-3">Compared Logistic Regression, Decision Trees, k-NN and SVM with Scikit-learn.</p></article>
-        <article class="card"><h3 class="text-xl font-bold">TaskFlow</h3><p class="my-3">A task manager with full CRUD and saved data, in plain JavaScript.</p><a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Capstone-Project">View code</a><a class="nav-link ml-4" href="https://capstoneproject-psi-lilac.vercel.app">Live demo</a></article>
-        <article class="card"><h3 class="text-xl font-bold">Product Browser</h3><p class="my-3">Live API data with search, sorting, categories and a saved cart.</p><a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Dynamic-JavaScript-DOM">View code</a></article>
-        <article class="card"><h3 class="text-xl font-bold">AYASK (team project)</h3><p class="my-3">Conveyor belt health monitoring system for Smart India Hackathon.</p><a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Ayask">View code</a></article>
-        <article class="card"><h3 class="text-xl font-bold">Orbit Admin</h3><p class="my-3">A responsive dashboard made with Grid, Flexbox and CSS animations.</p><a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Admin">View code</a></article>
-        <article class="card"><h3 class="text-xl font-bold">ShipIt Chennai 2027</h3><p class="my-3">A landing page for a fictional developer conference, in HTML and CSS.</p><a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Responsive-Event-Landing-Page">View code</a></article>
-        <article class="card"><h3 class="text-xl font-bold">Design Tokens Dashboard</h3><p class="my-3">Mobile-first layout with CSS variables and light and dark themes.</p><a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Responsive-Design-Tokens-Mobile-First-CSS-Architecture">View code</a></article>
+        <article class="card">
+          <h3 class="text-xl font-bold">AI Helmet Detection</h3>
+          <p class="my-3">Real-time detection of people not wearing helmets, using Python and OpenCV.</p>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">Telecom RAG Q&amp;A</h3>
+          <p class="my-3">Hackathon project: a retrieval-augmented question answering pipeline, evaluated with RAGAS.</p>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">ML Model Studies</h3>
+          <p class="my-3">Compared Logistic Regression, Decision Trees, k-NN and SVM with Scikit-learn.</p>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">TaskFlow</h3>
+          <p class="my-3">A task manager with full CRUD and saved data, in plain JavaScript.</p>
+          <a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Capstone-Project">View code</a>
+          <a class="nav-link ml-4" href="https://capstoneproject-psi-lilac.vercel.app">Live demo</a>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">Product Browser</h3>
+          <p class="my-3">Live API data with search, sorting, categories and a saved cart.</p>
+          <a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Dynamic-JavaScript-DOM">View code</a>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">AYASK (team project)</h3>
+          <p class="my-3">Conveyor belt health monitoring system for Smart India Hackathon.</p>
+          <a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Ayask">View code</a>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">Orbit Admin</h3>
+          <p class="my-3">A responsive dashboard made with Grid, Flexbox and CSS animations.</p>
+          <a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Admin">View code</a>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">ShipIt Chennai 2027</h3>
+          <p class="my-3">A landing page for a fictional developer conference, in HTML and CSS.</p>
+          <a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Responsive-Event-Landing-Page">View code</a>
+        </article>
+        <article class="card">
+          <h3 class="text-xl font-bold">Design Tokens Dashboard</h3>
+          <p class="my-3">Mobile-first layout with CSS variables and light and dark themes.</p>
+          <a class="nav-link" href="https://github.com/chezhiyanvk18-bit/Responsive-Design-Tokens-Mobile-First-CSS-Architecture">View code</a>
+        </article>
       </div>
     </section>
 
     <section id="contact" class="section">
       <h2 class="title">Contact</h2>
+      <!-- FormSubmit emails each message to me -->
       <form action="https://formsubmit.co/chezhiyanvk18@gmail.com" method="POST" class="grid max-w-xl gap-4">
         <input class="field" type="text" name="name" placeholder="Your name" aria-label="Your name" required>
         <input class="field" type="email" name="email" placeholder="Your email" aria-label="Your email" required>
@@ -114,5 +167,28 @@
       <a class="nav-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=chezhiyanvk18@gmail.com" target="_blank" rel="noopener">✉ chezhiyanvk18@gmail.com</a>
     </div>
   </footer>
+
+  <script>
+    // 1. Open and close the mobile menu
+    const menu = document.getElementById("menu");
+    const menuBtn = document.getElementById("menuBtn");
+    menuBtn.onclick = () => {
+      const isHidden = menu.classList.toggle("hidden");
+      menu.classList.toggle("flex", !isHidden);
+      menuBtn.setAttribute("aria-expanded", !isHidden);
+    };
+    menu.onclick = () => { if (menuBtn.offsetParent) menuBtn.click(); };
+
+    // 2. Playground: add or remove the class written on the button
+    const box = document.getElementById("box");
+    document.querySelectorAll(".toggle").forEach((btn) => {
+      btn.onclick = () => {
+        const name = btn.textContent;
+        if (name === "bg-pink-300") box.classList.toggle("bg-amber-300");
+        btn.setAttribute("aria-pressed", box.classList.toggle(name));
+        btn.classList.toggle("ring-4");
+      };
+    });
+  </script>
 </body>
 </html>
