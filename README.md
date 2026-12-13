@@ -1,4 +1,4 @@
-# Responsive Portfolio (Week 5)
+# Responsive Portfolio 
 
 A portfolio landing page built with HTML, Tailwind CSS and a little JavaScript.
 
